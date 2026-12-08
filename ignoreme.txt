@@ -1,1 +1,2 @@
-Fichier à ignorer
+﻿Fichier à ignorer
+2e ligne ajoutée
